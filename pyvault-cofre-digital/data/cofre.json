@@ -1,0 +1,28 @@
+{
+    "utilizadores": {
+        "ana_silva": {
+            "hash_password": "cfc6c0ddfd7efde9de783feaeee5b54695ebdff4488e51472401665523510294",
+            "salt": "ea23a7e5cbbbda91ad2a1097f9538d52",
+            "notas": [
+                {
+                    "titulo": "gAAAAABrIZ5ctCnlOJ2YA4r7xDQJCtizQuBmC4YjTBP0F8xokHp-s5r4ZTnPgvk_BEWc1kzDkpQHKY5XIpiCoss6wV24DvVjGw==",
+                    "conteudo_cifrado": "gAAAAABrIZ5ctKXXU5xcdOeEYzc8NEHE2cZpQ131TB04KFGwCvHykvD3dGgbZK_Bg9XfaB3Tww4-NOLxf7E5DHEyFi5wT_SDYbJyeeLYb0oiMNeJNsAjm40Kd20vr6AQsenoqnlkk8uZ"
+                },
+                {
+                    "titulo": "gAAAAABrIZ5cvlEY8kTWsD0qFVtbltktZEFDjTSFlDcruO1aqdeQBPRuC6S_FfF0wDtHQjrtzgzzfypT8qr-3KHsjwJemYNRwj6B0Gzk3tnkLQRlM-6wn-g=",
+                    "conteudo_cifrado": "gAAAAABrIZ5cYoDv7AuCQ_-W_xnx596ClPrBhF0CiMK8YqVFc9MqGSIzs9sRkMNWaq6nBpv71DdjUddZjn22rOSDVDZfUagfCGj07fEmCgDLM2Ku7waEzDQ="
+                }
+            ]
+        },
+        "joao.pereira": {
+            "hash_password": "2cfe91f241c1c149c4ba2d6121a9d59c8a5ac204b27d3b076496e1ca0d56d68e",
+            "salt": "1e251420eae605b8f3760099b0da34c4",
+            "notas": [
+                {
+                    "titulo": "gAAAAABrIZ5cBHRHQSapCLtzTUggUQ0NqIJkNF-9Tgno_P-GVssNYsvc99ngtsVYUrxnRSEAk9Vqlnc2vQJPFwQ_EX_alqGorD3NbdJVlpzUU2Ng_eETx24=",
+                    "conteudo_cifrado": "gAAAAABrIZ5cIUL9Nu3AXzMCScENELcuWSg9ZrqEa7JBmQwOtAsQ8KXdVmDwpQckHromO6JjRsJddtbes_-Hw4yfS46uWPzWfJBKAgIdTZj_6cuf98Q_CUN8BVBy2G-FDtIBlFFITNJ33LLioU_tlUMfeN7Vu9N6Ww=="
+                }
+            ]
+        }
+    }
+}
